@@ -1,0 +1,117 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa; /* Светлый синий фон */
+    color: #00796b; /* Тёмно-синий цвет текста */
+}
+
+header {
+    background-color: #00796b;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Стиль для раздела "Что такое Почики?" */
+.intro h2 {
+    font-size: 2rem;
+    color: #00796b;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+/* Галерея Почиков */
+.gallery {
+    margin-top: 40px;
+}
+
+.gallery h2 {
+    font-size: 2rem;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item p {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* Формы */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #00796b;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 10px;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #004d40;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
